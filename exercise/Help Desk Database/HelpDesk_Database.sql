@@ -717,3 +717,13 @@ UNION ALL
 SELECT 'Created Indexes', COUNT(*)
 FROM sys.indexes
 WHERE name LIKE 'idx_%';
+
+-- Display all tables in the database
+SELECT
+    TABLE_SCHEMA,
+    TABLE_NAME
+FROM INFORMATION_SCHEMA.TABLES
+WHERE TABLE_TYPE = 'BASE TABLE'
+ORDER BY TABLE_NAME;
+
+
